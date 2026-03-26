@@ -65,7 +65,7 @@ async def get_text(message: types.Message, state: FSMContext):
     text = message.text
     chat_id = message.chat.id
 
-    # сохраняем
+    
     user_notes.setdefault(chat_id, []).append(text)
 
     await message.answer(f"✅ Сохранено! Напомню через {delay} сек ⏳")
